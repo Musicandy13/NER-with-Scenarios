@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import {
   ResponsiveContainer,
   BarChart,
@@ -764,7 +765,8 @@ return (
         <p>Practical apps. Better-informed decisions.</p>
         <a className="smx-policy-link" href="/privacy_policy_NER.html">Privacy Policy</a>
         <span>© 2026 SquareMetrix AI</span>
-      </footer>
+            </footer>
+      <Analytics />
     </div>
   );
 }
